@@ -1,0 +1,1 @@
+-e "target/\n*.log\n*.iml\n.idea/\n.vscode/\n" 

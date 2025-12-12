@@ -16,4 +16,5 @@ abstract class User {
     public Location getLocation(){
         return this.location;
     }
+    public abstract void notify(String message);
 }

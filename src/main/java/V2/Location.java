@@ -22,7 +22,7 @@ public class Location {
         return longitude;
     }
 
-    private double calcDistance(Location two){
+    public  double calcDistance(Location two){
         double dx=this.getLatitude()-two.getLatitude();
         double dy=this.getLongitude()-two.getLongitude();
         return Math.sqrt(dx*dx+dy*dy);
